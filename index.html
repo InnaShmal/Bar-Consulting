@@ -1,0 +1,151 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mixing dreams</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Mixing dreams</h1>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 2. Split section: left image, right text -->
+    <section class="split-section container" id="intro-services">
+      <div class="media services" aria-hidden="true"></div>
+      <div class="split-content">
+        <h2 class="split-title">Luxury services & curated experiences</h2>
+        <p>We design refined, tailored solutions for brands and individuals seeking excellence and clarity.</p>
+        <p>From strategy to execution, we keep it simple, elegant, and effective.</p>
+      </div>
+    </section>
+
+    <!-- 3. Centered intro -->
+    <section class="centered-section container" id="who">
+      <h2>Ciao! Who am I!</h2>
+      <p>I'm a connector and a builder. I help ideas find shape and people find each other.</p>
+      <p>My work focuses on strategy, brand presence, and meaningful collaborations across cities and cultures.</p>
+    </section>
+
+    <!-- 4. ABOUT like split: left photo, right centered text -->
+    <section class="split-section container" id="about">
+      <div class="media about" aria-hidden="true"></div>
+      <div class="split-content split-centered">
+        <h2>About</h2>
+        <p>Calm structure. Clear direction. Minimal noise. I work closely with clients to define goals, align teams, and move with purpose.</p>
+      </div>
+    </section>
+
+    <!-- 5. SERVICES -->
+    <section id="services">
+      <div class="section-ribbon">
+        <div class="container">
+          <h2>Services</h2>
+        </div>
+      </div>
+
+      <div class="container services-body">
+        <p class="services-lead">Focused, minimal, and practical. Pick what you need, or combine for an end‑to‑end path.</p>
+
+        <div class="cards-3">
+          <article class="card">
+            <div class="card-media una" aria-hidden="true"></div>
+            <h3>Brand Strategy</h3>
+            <p>Positioning, messaging, and a simple narrative that fits your market and audience.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-media due" aria-hidden="true"></div>
+            <h3>Business Development</h3>
+            <p>Pipelines, partnerships, and practical steps to open doors and sustain growth.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-media tre" aria-hidden="true"></div>
+            <h3>Events & Collaborations</h3>
+            <p>Selective gatherings that connect the right people with the right ideas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BLOG -->
+    <section class="container" id="blog">
+      <h2 class="visually-hidden">Blog</h2>
+
+      <article class="blog-row">
+        <div class="media" aria-hidden="true"></div>
+        <div class="blog-content">
+          <h3>Quiet strategy, strong results</h3>
+          <p>Why clarity beats noise and how to keep your brand focused in crowded spaces.</p>
+          <button class="btn-link" type="button">Continue reading</button>
+        </div>
+      </article>
+
+      <article class="blog-row reverse">
+        <div class="media" aria-hidden="true"></div>
+        <div class="blog-content">
+          <h3>Designing useful events</h3>
+          <p>Small, precise, and intentional: building gatherings that actually move work forward.</p>
+          <button class="btn-link" type="button">Continue reading</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 7. CONTACT FORM -->
+    <section class="container" id="contact">
+      <h2 class="center">Contact</h2>
+      <form class="contact-form" action="#" method="post" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" required />
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell me about your project"></textarea>
+        </div>
+
+        <div class="form-row check-row">
+          <label class="checkbox">
+            <input type="checkbox" name="signup" />
+            <span>Sign‑up for e‑mails</span>
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Send</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Mixing dreams</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
